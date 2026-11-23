@@ -17,7 +17,7 @@ namespace LimePDF;
 	use LimePDF\Graphics\DrawTrait;
 	use LimePDF\Graphics\GraphicsTrait;
 	use LimePDF\Graphics\ImageAddTrait;	
-	use LimePDF\Graphics\SVGTrait;
+	use LimePDF\Graphics\SvgTrait;
 	use LimePDF\Graphics\TransformationsTrait;
 	use LimePDF\Graphics\XObjectsTemplatesTrait;
 
@@ -61,7 +61,7 @@ namespace LimePDF;
 	use LimePDF\Utils\SignatureTrait;
 
 	use LimePDF\View\FormsTrait;
-	use LimePDF\View\OutPutTrait;
+	use LimePDF\View\OutputTrait;
 	use LimePDF\View\SetupTrait;
 
 	use LimePDF\Web\CellTrait;
